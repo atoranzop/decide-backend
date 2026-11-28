@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Decide.Api/Decide.Api.csproj" />
+    <Project Path="src/Decide.SharedKernel/Decide.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Candidates/">
+    <Project Path="src/Modules/Candidates/Decide.Candidates/Decide.Candidates.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Electoral/">
+    <Project Path="src/Modules/Electoral/Decide.Electoral/Decide.Electoral.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Identity/">
+    <Project Path="src/Modules/Identity/Decide.Identity/Decide.Identity.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Decide.Candidates.IntegrationTests/Decide.Candidates.IntegrationTests.csproj" />
+    <Project Path="tests/Decide.Candidates.UnitTests/Decide.Candidates.UnitTests.csproj" />
+    <Project Path="tests/Decide.Electoral.IntegrationTests/Decide.Electoral.IntegrationTests.csproj" />
+    <Project Path="tests/Decide.Electoral.UnitTests/Decide.Electoral.UnitTests.csproj" />
+    <Project Path="tests/Decide.Identity.IntegrationTests/Decide.Identity.IntegrationTests.csproj" />
+    <Project Path="tests/Decide.Identity.UnitTests/Decide.Identity.UnitTests.csproj" />
+  </Folder>
+</Solution>

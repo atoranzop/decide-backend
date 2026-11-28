@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Decide.SharedKernel\Decide.SharedKernel.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalVisibleTo Include="Decide.Candidates.UnitTests" />
+    <InternalVisibleTo Include="Decide.Candidates.IntegrationTests" />
+  </ItemGroup>
+
+</Project>
